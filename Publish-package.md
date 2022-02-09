@@ -1,4 +1,4 @@
-# Publish Package to npmjs manual
+# Publish Package to npmjs
 
 ## Description
 The document describes the steps that need to be done to set up automatic deployment of the package to the npm registry on the GitHub release event.
